@@ -9,3 +9,4 @@ __pycache__/
 raw_generations.jsonl
 raw_generations.partial.jsonl
 eval_results.jsonl
+thoughts_*.jsonl
